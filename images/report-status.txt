@@ -1,0 +1,10 @@
+{
+  "id": 2,
+  "user_id": 2,
+  "status": "done",
+  "file_name": "report-2.csv",
+  "rows_count": 3,
+  "error": null,
+  "created_at": "2026-12-18 19:59:06.908032",
+  "finished_at": "2026-12-18 19:59:09.010465"
+}
